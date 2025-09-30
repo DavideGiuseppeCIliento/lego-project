@@ -1,0 +1,28 @@
+{
+  "name": "lego-express",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js",
+    "dev": "node src/index.js --watch"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "app backend dell'e-commerce del team 7 lista dei moduli da installare per l'avvio in locale: npm i express npm i express-router npm i cors npm i dotenv npm i mysql2",
+  "dependencies": {
+    "@paypal/checkout-server-sdk": "^1.0.3",
+    "axios": "^1.10.0",
+    "cheerio": "^1.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "express-router": "^0.0.1",
+    "fs": "^0.0.1-security",
+    "mysql2": "^3.14.1",
+    "nodemailer": "^7.0.5",
+    "querystring": "^0.2.1",
+    "soap": "^1.1.12",
+    "xml2js": "^0.6.2"
+  }
+}

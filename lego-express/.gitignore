@@ -1,0 +1,10 @@
+# Node.js
+node_modules/
+.env
+
+# File di sistema
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
